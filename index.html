@@ -3,32 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bedroom Tapes — Privacy Policy</title>
-<meta name="description" content="Privacy Policy for Bedroom Tapes, an on-device music studio by MOUD Labs.">
-<meta name="theme-color" content="#f7f2e8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#12100e" media="(prefers-color-scheme: dark)">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<title>Bedroom Tapes Privacy Policy</title>
+<meta name="description" content="Privacy Policy for Bedroom Tapes by MOUD Labs.">
+<meta name="color-scheme" content="light dark">
 <style>
-  /* The app's Theme: background, card, card stroke and the cassette-orange accent. */
   :root {
-    --bg: #f7f2e8;
-    --card: #fffcf7;
-    --stroke: rgba(115, 89, 64, 0.12);
-    --ink: #1d1a17;
-    --muted: rgba(60, 60, 67, 0.62);
-    --accent: #db783d;
-    --rule: rgba(115, 89, 64, 0.14);
+    --bg: #ffffff;
+    --ink: #1d1d1f;
+    --secondary: #6e6e73;
+    --rule: #d2d2d7;
+    --link: #c2622d;
+    --fill: #f5f5f7;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #12100e;
-      --card: #211d1a;
-      --stroke: rgba(255, 255, 255, 0.07);
-      --ink: #f2ede6;
-      --muted: rgba(235, 235, 245, 0.6);
-      --rule: rgba(255, 255, 255, 0.08);
+      --bg: #000000;
+      --ink: #f5f5f7;
+      --secondary: #a1a1a6;
+      --rule: #424245;
+      --link: #f08c4f;
+      --fill: #1d1d1f;
     }
   }
   * { box-sizing: border-box; }
@@ -36,46 +30,49 @@
     margin: 0;
     background: var(--bg);
     color: var(--ink);
-    font: 18px/1.6 "Gentium Book Plus", Georgia, serif;
-    -webkit-text-size-adjust: 100%;
+    font: 17px/1.47 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    letter-spacing: -0.022em;
+    -webkit-font-smoothing: antialiased;
   }
-  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
-  header { text-align: center; margin-bottom: 28px; }
-  header img { width: min(300px, 70%); height: auto; filter: drop-shadow(0 10px 18px rgba(0,0,0,0.25)); }
-  .eyebrow { color: var(--accent); font-weight: 700; font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase; margin: 22px 0 4px; }
-  h1 { font-weight: 700; font-size: clamp(30px, 6vw, 40px); line-height: 1.15; margin: 0 0 8px; }
-  .meta { color: var(--muted); font-size: 15px; margin: 0; }
-  .card {
-    background: var(--card);
-    border: 1px solid var(--stroke);
-    border-radius: 20px;
-    padding: 18px 20px;
-    margin: 16px 0;
+  main { max-width: 692px; margin: 0 auto; padding: 72px 22px 88px; }
+  header { margin-bottom: 48px; }
+  header img { width: 96px; height: auto; display: block; margin-bottom: 24px; }
+  h1 {
+    font: 600 48px/1.08 -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    letter-spacing: -0.003em;
+    margin: 0 0 12px;
   }
-  .card > :first-child { margin-top: 0; }
-  .card > :last-child { margin-bottom: 0; }
-  .summary { border-left: 4px solid var(--accent); }
-  /* Section titles as the app's card labels: small, bold, uppercase, secondary. */
-  h2 { font-weight: 700; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
-  h3 { font-weight: 700; font-size: 18px; margin: 18px 0 6px; }
-  a { color: var(--accent); font-weight: 700; text-decoration: none; }
+  .meta { color: var(--secondary); font-size: 14px; margin: 0; }
+  .lead { font-size: 21px; line-height: 1.38; letter-spacing: 0.011em; margin: 0 0 16px; }
+  section { border-top: 1px solid var(--rule); padding-top: 32px; margin-top: 40px; }
+  h2 {
+    font: 600 28px/1.14 -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    letter-spacing: 0.007em;
+    margin: 0 0 16px;
+  }
+  h3 { font-size: 19px; font-weight: 600; margin: 28px 0 8px; }
+  p { margin: 0 0 14px; }
+  a { color: var(--link); text-decoration: none; }
   a:hover { text-decoration: underline; }
-  ul { padding-left: 22px; }
+  ul { padding-left: 20px; margin: 0 0 14px; }
   li { margin: 6px 0; }
-  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 10px 0; }
-  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--rule); }
-  th { font-weight: 700; color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; }
-  tr:last-child td { border-bottom: 0; }
-  footer { margin-top: 40px; text-align: center; color: var(--muted); font-size: 15px; }
-  footer img { height: 44px; width: auto; display: block; margin: 0 auto 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 8px 0 18px; }
+  th, td { text-align: left; vertical-align: top; padding: 12px 10px 12px 0; border-bottom: 1px solid var(--rule); }
+  th { font-weight: 600; color: var(--secondary); font-size: 13px; }
+  footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--rule); color: var(--secondary); font-size: 12px; }
+  footer img { height: 28px; width: auto; display: block; margin-bottom: 12px; }
+  @media (max-width: 734px) {
+    main { padding-top: 48px; }
+    h1 { font-size: 40px; }
+    h2 { font-size: 24px; }
+    .lead { font-size: 19px; }
+  }
   @media (max-width: 560px) {
-    body { font-size: 17px; }
     table, thead, tbody, tr, th, td { display: block; }
     thead { display: none; }
-    tr { border-bottom: 1px solid var(--rule); padding: 8px 0; }
-    tr:last-child { border-bottom: 0; }
-    td { border: 0; padding: 3px 0; }
-    td:first-child { font-weight: 700; }
+    tr { border-bottom: 1px solid var(--rule); padding: 10px 0; }
+    td { border: 0; padding: 2px 0; }
+    td:first-child { font-weight: 600; }
   }
 </style>
 </head>
@@ -83,24 +80,21 @@
 <main>
   <header>
     <img src="assets/cassette.png" alt="" width="720" height="489">
-    <p class="eyebrow">Bedroom Tapes</p>
-    <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: December 13, 2026 · Last updated: December 13, 2026</p>
+    <h1>Bedroom Tapes Privacy Policy</h1>
+    <p class="meta">Effective December 13, 2026</p>
   </header>
 
-  <div class="card summary">
-    <p><strong>The short version:</strong> Bedroom Tapes makes your songs on your own device. There are no accounts, no ads, no analytics and no tracking, and nothing you type or make is sent to us.</p>
-    <p>The app downloads its music model from Hugging Face the first time you open it. The only time your songs leave your device is if you turn on the optional <strong>Agents</strong> feature, which lets an AI assistant ask Bedroom Tapes for songs. Then the requests and the finished songs made for them pass through our relay, which deletes the songs within 30 days.</p>
-  </div>
+  <p class="lead">Bedroom Tapes makes your songs on your own device. There are no accounts, no ads, no analytics and no tracking, and nothing you type or make is sent to us.</p>
+  <p>The app downloads its music model from Hugging Face the first time you open it. Your songs only leave your device if you turn on Agents, which lets an AI assistant ask Bedroom Tapes for songs. Then the requests and the songs made for them pass through our relay, which deletes the songs within 30 days.</p>
 
-  <section class="card">
-  <h2>1. Who we are</h2>
-  <p>Bedroom Tapes (the "App") is developed and published by MOUD Labs ("we," "us," or "our"), an independent developer based in Kentucky, United States. This policy explains what information the App handles and how. It applies to the App on iPhone, iPad and Mac.</p>
+  <section>
+    <h2>Who we are</h2>
+    <p>Bedroom Tapes is made by MOUD Labs, an independent developer in Kentucky, United States. This policy explains what information Bedroom Tapes handles and how, on iPhone, iPad and Mac.</p>
   </section>
 
-  <section class="card">
-  <h2>2. Information we do not collect</h2>
-  <p>The App does not:</p>
+  <section>
+    <h2>What we don’t collect</h2>
+    <p>Bedroom Tapes does not:</p>
   <ul>
     <li>Ask you to create an account or give your name, email address or phone number.</li>
     <li>Include advertising, analytics, crash-reporting or tracking software from any third party.</li>
@@ -110,33 +104,33 @@
   </ul>
   </section>
 
-  <section class="card">
-  <h2>3. Information stored on your device</h2>
-  <p>Songs are made by an AI music model that runs on your device. Everything you make, and everything you type to make it, stays in the App's storage on your device:</p>
+  <section>
+    <h2>What stays on your device</h2>
+    <p>Songs are made by an AI music model that runs on your device. Everything you make, and everything you type to make it, stays in Bedroom Tapes’ storage on your device:</p>
   <ul>
     <li>Your songs: the audio, cover art, waveform, sheet music, and the title, style, lyrics and settings you used.</li>
     <li>Songs waiting in your queue, your presets, and your settings.</li>
     <li>The downloaded model files (about 4.5 GB after setup).</li>
-    <li>If you enter one, a Hugging Face access token, kept in the iOS Keychain (see section 4).</li>
+    <li>If you enter one, a Hugging Face access token, kept in the iOS Keychain (see Downloading the music model).</li>
   </ul>
   <p><strong>Audio files you choose for Inspo</strong> (to find a song's tempo and key) are analyzed on your device and are not uploaded or kept. <strong>Write lyrics with Apple Intelligence</strong> uses Apple's on-device model, so what you write is not sent to us or to Apple. Songs you share go wherever you choose to send them.</p>
-  <p>We cannot see any of this. It may be included in your device backups (such as iCloud Backup) according to your own Apple settings. Deleting a song removes it, and deleting the App removes everything.</p>
+  <p>We cannot see any of this. It may be included in your device backups (such as iCloud Backup) according to your own Apple settings. Deleting a song removes it, and deleting Bedroom Tapes removes everything.</p>
   </section>
 
-  <section class="card">
-  <h2>4. Downloading the music model</h2>
-  <p>The first time you open the App, it downloads the ACE Music model files (about 7.9 GB) from <a href="https://huggingface.co">Hugging Face</a>, a third-party service. Like any web request, this tells Hugging Face your IP address and that the files were requested. If you add a Hugging Face access token in Settings, it is sent only to Hugging Face, and only when a download needs it. Hugging Face handles this under <a href="https://huggingface.co/privacy">its own privacy policy</a>. After setup, making songs needs no internet connection.</p>
+  <section>
+    <h2>Downloading the music model</h2>
+    <p>The first time you open Bedroom Tapes, it downloads the ACE Music model files (about 7.9 GB) from <a href="https://huggingface.co">Hugging Face</a>, a third-party service. Like any web request, this tells Hugging Face your IP address and that the files were requested. If you add a Hugging Face access token in Settings, it is sent only to Hugging Face, and only when a download needs it. Hugging Face handles this under <a href="https://huggingface.co/privacy">its own privacy policy</a>. After setup, making songs needs no internet connection.</p>
   </section>
 
-  <section class="card">
-  <h2>5. Agents (optional)</h2>
-  <p>Agents is off until you turn it on in Settings › Agents. It lets an AI assistant, such as Claude, ChatGPT or Biscuit, ask Bedroom Tapes for songs. The songs are still made on your device. Requests and finished songs pass through the Bedroom Tapes relay, a small service we run on Cloudflare.</p>
+  <section>
+    <h2>Agents</h2>
+    <p>Agents is off until you turn it on in Settings › Agents. It lets an AI assistant, such as Claude, ChatGPT or Biscuit, ask Bedroom Tapes for songs. The songs are still made on your device. Requests and finished songs pass through the Bedroom Tapes relay, a small service we run on Cloudflare.</p>
 
   <h3>What the relay keeps</h3>
   <table>
     <thead><tr><th>What</th><th>Why</th><th>How long</th></tr></thead>
     <tbody>
-      <tr><td>A random ID for your device's connection (a "studio"), and SHA-256 hashes of its access tokens (never the tokens themselves)</td><td>To route requests to your device and check who may use them</td><td>Until you disconnect</td></tr>
+      <tr><td>A random ID for your device's connection, and SHA-256 hashes of its access tokens (never the tokens themselves)</td><td>To route requests to your device and check who may use them</td><td>Until you disconnect</td></tr>
       <tr><td>Your device's push notification address (an Apple push token)</td><td>To tell you when an agent asks for a song</td><td>Until you disconnect, or until Apple reports it is no longer valid</td></tr>
       <tr><td>The song requests: title, style, lyrics, length, tempo and key, and how each one stands</td><td>To pass the request to your device and report back to the agent</td><td>The newest 60 are kept; older ones are deleted. All are deleted when you disconnect.</td></tr>
       <tr><td>The finished songs made for agents (audio files)</td><td>So the agent can play or download them</td><td>Deleted after 30 days, or when you disconnect</td></tr>
@@ -156,50 +150,50 @@
   </ul>
   </section>
 
-  <section class="card">
-  <h2>6. Notifications and background use</h2>
-  <p>If you allow notifications, the App tells you when a song is ready, when one didn't finish, or (with Agents) when an agent has asked for a song. If you leave the App while a song is being made, it can keep going in the background with a system progress indicator, which you can cancel. Songs keep playing from the Lock Screen and Control Center. None of this sends information to us.</p>
+  <section>
+    <h2>Notifications and background use</h2>
+    <p>If you allow notifications, Bedroom Tapes tells you when a song is ready, when one didn't finish, or (with Agents) when an agent has asked for a song. If you leave Bedroom Tapes while a song is being made, it can keep going in the background with a system progress indicator, which you can cancel. Songs keep playing from the Lock Screen and Control Center. None of this sends information to us.</p>
   </section>
 
-  <section class="card">
-  <h2>7. Shortcuts and Siri</h2>
-  <p>The App offers Shortcuts actions, such as making a song. They run on your device. What you put in a shortcut is handled by Apple's Shortcuts app under Apple's terms.</p>
+  <section>
+    <h2>Shortcuts</h2>
+    <p>Bedroom Tapes offers Shortcuts actions, such as making a song. They run on your device. What you put in a shortcut is handled by Apple's Shortcuts app under Apple's terms.</p>
   </section>
 
-  <section class="card">
-  <h2>8. Links to other websites</h2>
-  <p>The App links to <a href="https://acemusic.ai">acemusic.ai</a> (the makers of the music model) and <a href="https://moudlabs.com">moudlabs.com</a>. Those sites have their own privacy practices, and this policy does not cover them.</p>
+  <section>
+    <h2>Other websites</h2>
+    <p>Bedroom Tapes links to <a href="https://acemusic.ai">acemusic.ai</a> (the makers of the music model) and <a href="https://moudlabs.com">moudlabs.com</a>. Those sites have their own privacy practices, and this policy does not cover them.</p>
   </section>
 
-  <section class="card">
-  <h2>9. Children's privacy</h2>
-  <p>The App is not directed to children under 13, and we do not knowingly collect personal information from anyone, including children. If you believe a child has given us information some other way, such as by email, contact us and we will delete it.</p>
+  <section>
+    <h2>Children</h2>
+    <p>Bedroom Tapes is not directed to children under 13, and we do not knowingly collect personal information from anyone, including children. If you believe a child has given us information some other way, such as by email, contact us and we will delete it.</p>
   </section>
 
-  <section class="card">
-  <h2>10. Your choices and rights</h2>
-  <ul>
-    <li>Delete songs in the Library, or delete the App to remove everything it stored on your device.</li>
+  <section>
+    <h2>Your choices</h2>
+    <ul>
+    <li>Delete songs in the Library, or delete Bedroom Tapes to remove everything it stored on your device.</li>
     <li>Leave Agents off, remove an agent, or disconnect to delete everything the relay holds for you.</li>
-    <li>Allow or deny notifications for the App in iOS Settings.</li>
+    <li>Allow or deny notifications for Bedroom Tapes in iOS Settings.</li>
     <li>Remove the Hugging Face token in Settings by clearing the field and saving.</li>
   </ul>
-  <p>If you live somewhere with privacy laws that give you specific rights (such as the EU, UK or California), those rights apply in full. Disconnecting Agents deletes everything the relay holds for you. Because it is not linked to your identity, we may not be able to find it from an email request, so disconnecting in the App is the surest way. If you email us, we use your email only to reply and delete it when it's no longer needed.</p>
+  <p>If you live somewhere with privacy laws that give you specific rights (such as the EU, UK or California), those rights apply in full. Disconnecting Agents deletes everything the relay holds for you. Because it is not linked to your identity, we may not be able to find it from an email request, so disconnecting in Bedroom Tapes is the surest way. If you email us, we use your email only to reply and delete it when it's no longer needed.</p>
   </section>
 
-  <section class="card">
-  <h2>11. Changes to this policy</h2>
-  <p>If a future update changes what the App handles, we will update this page and the "Last updated" date above before that update is released.</p>
+  <section>
+    <h2>Changes to this policy</h2>
+    <p>If a future update changes what Bedroom Tapes handles, we will update this page and the “Last updated” date above before that update is released.</p>
   </section>
 
-  <section class="card">
-  <h2>12. Contact</h2>
-  <p>Questions about this policy or the App? Email <a href="mailto:mabdelhafizstudio@gmail.com">mabdelhafizstudio@gmail.com</a>.</p>
+  <section>
+    <h2>Contact us</h2>
+    <p>Questions about this policy or Bedroom Tapes? Email <a href="mailto:mahmoud@moudlabs.com">mahmoud@moudlabs.com</a>.</p>
   </section>
 
   <footer>
     <a href="https://moudlabs.com" aria-label="MoudLabs"><img src="assets/moudlabs.png" alt="MoudLabs" width="400" height="216"></a>
-    © 2026 MOUD Labs · Powered by <a href="https://acemusic.ai">ACE Music</a>
+    Copyright © 2026 MOUD Labs. All rights reserved. Songs are made with ACE Music v1 Flash, used under its community license.
   </footer>
 </main>
 </body>
